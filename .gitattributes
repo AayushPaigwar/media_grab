@@ -1,0 +1,5 @@
+# Ignore everything by default
+* linguist-detectable=false
+
+# Only count Dart
+*.dart linguist-detectable=true
